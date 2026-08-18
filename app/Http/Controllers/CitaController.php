@@ -37,7 +37,8 @@ class CitaController extends Controller
             'mascota' => 'required',
             'dueno' => 'required',
             'fecha' => 'required',
-            'motivo' => 'required'
+            'motivo' => 'required',
+            'doctora' => 'required'
         ]);
 
         // CREAR NUEVA CITA EN LA BASE DE DATOS
@@ -65,6 +66,7 @@ class CitaController extends Controller
             'dueno' => 'required',
             'fecha' => 'required',
             'motivo' => 'required'
+            'doctora' => 'required'
         ]);
 
         // ACTUALIZAR INFORMACION

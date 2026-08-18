@@ -13,5 +13,6 @@ class Cita extends Model
         'dueno',
         'fecha',
         'motivo'
+        'doctora'
     ];
 }
